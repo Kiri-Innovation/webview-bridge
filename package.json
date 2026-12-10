@@ -1,0 +1,13 @@
+{
+  "name": "@kiri/webview-bridge",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": "./web/src/index.ts",
+  "files": [
+    "web/src"
+  ],
+  "scripts": {
+    "test": "node --test web/test/bridge.test.ts"
+  }
+}

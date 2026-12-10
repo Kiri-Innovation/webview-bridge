@@ -1,0 +1,7 @@
+{
+  "name": "webview_bridge",
+  "version": "0.1.0",
+  "description": "Bidirectional ArkWeb messaging",
+  "main": "Index.ets",
+  "dependencies": {}
+}

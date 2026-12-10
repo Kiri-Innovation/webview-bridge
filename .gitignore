@@ -1,0 +1,27 @@
+# macOS / OS
+.DS_Store
+
+# Web
+/node_modules/
+/dist/
+
+# iOS / SwiftPM
+/.build/
+/.swiftpm/
+tests/webview/ios/.build/
+tests/webview/ios/.swiftpm/
+
+# Android / Gradle
+android/.gradle/
+android/.kotlin/
+android/build/
+android/local.properties
+android/.cxx/
+
+# HarmonyOS / Hvigor / OHPM
+.hvigor/
+harmonyos/.hvigor/
+harmonyos/build/
+harmonyos/oh_modules/
+harmonyos/BuildProfile.ets
+harmonyos/src/ohosTest/resources/rawfile/responses.json

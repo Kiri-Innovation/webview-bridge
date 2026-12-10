@@ -1,0 +1,7 @@
+{
+  "module": {
+    "name": "webview_bridge",
+    "type": "har",
+    "deviceTypes": ["default", "tablet"]
+  }
+}

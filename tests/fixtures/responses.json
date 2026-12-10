@@ -1,0 +1,27 @@
+[
+  {
+    "name": "explicit null is a valid result",
+    "fields": { "result": null },
+    "result": null
+  },
+  {
+    "name": "structured results keep their JSON types",
+    "fields": { "result": { "theme": "dark", "tags": ["preview"], "enabled": true } },
+    "result": { "theme": "dark", "tags": ["preview"], "enabled": true }
+  },
+  {
+    "name": "missing result is not null",
+    "fields": {},
+    "errorCode": "INVALID_RESPONSE"
+  },
+  {
+    "name": "result and error cannot coexist",
+    "fields": { "result": null, "error": { "code": "INVALID_PARAMS", "message": "Invalid input" } },
+    "errorCode": "INVALID_RESPONSE"
+  },
+  {
+    "name": "remote errors keep their code",
+    "fields": { "error": { "code": "INVALID_PARAMS", "message": "Invalid input" } },
+    "errorCode": "INVALID_PARAMS"
+  }
+]
